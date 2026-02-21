@@ -30,8 +30,6 @@ public class PatientCase {
     @JoinColumn(name = "faculty_id_fk", nullable = false)
     private Faculty faculty;
 
-
-
     @Column(name = "case_detail", nullable = false, columnDefinition = "TEXT")
     private String caseDetail;
 

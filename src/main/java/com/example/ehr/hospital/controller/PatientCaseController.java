@@ -88,4 +88,14 @@ public class PatientCaseController {
 
     }
 
+    @PostMapping("/getById")
+    public ResponseEntity<?> getById(@RequestBody  PatientCaseDto cases) {
+        try {
+            return  ResponseEntity.ok(service.findByCaseId(cases.getId()));
+        } catch (Exception e) {
+            return ResponseEntity.status(500).body(e.getLocalizedMessage());
+        }
+
+    }
+
 }

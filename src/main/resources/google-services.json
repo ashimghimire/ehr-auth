@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "129421936676",
+    "project_id": "ehrrecord-d0e21",
+    "storage_bucket": "ehrrecord-d0e21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129421936676:android:18fdf0fdd324871ee5b0b1",
+        "android_client_info": {
+          "package_name": "com.example.ehr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2H9kYEjesb8ckeFT6h20Bqth9u1NDwbo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129421936676:android:8717cf6e184be86ce5b0b1",
+        "android_client_info": {
+          "package_name": "com.example.ehr2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2H9kYEjesb8ckeFT6h20Bqth9u1NDwbo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -19,6 +19,7 @@ import org.springframework.stereotype.Service;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 
 @Service
 public class PatientCaseService {
@@ -84,4 +85,16 @@ public class PatientCaseService {
          map.put("caseCount",count);
          return map;
     }
+
+    public PatientCase findByCaseId(int caseId){
+        try{
+           Optional<PatientCase> patientCase=repository.findById(caseId);
+           if(patientCase.isPresent())
+               return patientCase.get();
+        } catch (Exception e){
+            return null;
+        }
+        return null;
+    }
+
 }

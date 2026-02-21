@@ -51,6 +51,10 @@ public class Patient {
     @JsonIgnore
     private List<PatientCase> cases = new ArrayList<>();
 
+    @OneToMany(mappedBy = "patient", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    private List<FeedBack> feedBacks = new ArrayList<>();
+
     @Column(nullable = false)
     private boolean active = true; // patient status
 }
